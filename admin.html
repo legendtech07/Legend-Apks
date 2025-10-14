@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | Legend APKs</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="admin.js" defer></script>
+</head>
+<body>
+  <div id="loader"></div>
+  <h1>Admin Dashboard</h1>
+
+  <section id="addApp">
+    <h2>Add New App/Game</h2>
+    <input id="appName" placeholder="App Name">
+    <input id="appCategory" placeholder="Category (App/Game/Tool)">
+    <input id="appImage" placeholder="Image URL">
+    <input id="appLink" placeholder="MediaFire Link">
+    <button id="addBtn">Add App</button>
+  </section>
+
+  <section id="appSection">
+    <h2>All Uploaded Apps</h2>
+    <ul id="appList"></ul>
+  </section>
+
+  <section id="userSection">
+    <h2>Registered Users</h2>
+    <ul id="userList"></ul>
+  </section>
+
+  <script src="loader.js"></script>
+</body>
+</html>
